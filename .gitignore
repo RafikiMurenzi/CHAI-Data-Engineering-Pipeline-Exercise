@@ -1,0 +1,9 @@
+# Secrets / keys
+.env
+*.pem
+*.key
+*.ppk
+id_rsa
+id_ed25519
+ramu
+ramu.pub
