@@ -1,0 +1,17 @@
+weather-pipeline/
+  docker-compose.yml
+  Dockerfile
+  requirements.txt
+  .env.example
+  README.md
+  REPORT.md
+  src/
+    config.py
+    ingest.py
+    transform.py
+    load.py
+    model.py
+    run_pipeline.py
+  data/
+    raw/
+    processed/
